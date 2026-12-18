@@ -16,7 +16,7 @@
     "@types/jsonpath": "0.2.2",
     "@types/node": "18.17.11",
     "@types/react": "18.2.21",
-    "fast-xml-parser": "4.2.7",
+    "fast-xml-parser": "5.12.1",
     "jsonpath": "1.1.1",
     "prettier-plugin-tailwindcss": "0.2.8"
   },
